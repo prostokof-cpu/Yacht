@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sailing Expedition | Катамаран Тур</title>
+
+    <!-- Fonts: Playfair Display (Luxury) + Lato (Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">KONSTANTIN YACHT</div>
+
+            <ul class="nav-links">
+                <li><a href="#about">Яхта</a></li>
+                <li><a href="#route">Маршрут</a></li>
+                <li><a href="#booking">Цены</a></li>
+                <li><a href="https://t.me/Konstantinstcapitan">Telegram</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <!-- Split Screen Hero -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <span class="subtitle">Экспедиция по Турции</span>
+                    <h1>Откройте море в полной свободе.</h1>
+                    <p>Семь дней тишины, ветра и скрытых бухт. Частное путешествие от Ялова до Книдоса на полностью
+                        оборудованном катамаране.</p>
+                    <a href="#booking" class="hero-btn">Забронировать путешествие</a>
+                </div>
+                <div class="hero-media">
+                    <div class="start-video-wrapper">
+                        <video autoplay muted loop playsinline>
+                            <source src="video_2025-12-23_17-46-17.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="amenities">
+        <div class="container">
+            <div class="section-head">
+                <span class="subtitle">На борту</span>
+                <h2>Комфорт и Оснащение</h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <span class="amenity-icon">✦</span>
+                    <h3>4 Каюты</h3>
+                    <p>Приватные двухместные каюты</p>
+                </div>
+                <div class="amenity-item">
+                    <span class="amenity-icon">✦</span>
+                    <h3>Удобства</h3>
+                    <p>3 Душа (гор. вода) и 2 Гальюна</p>
+                </div>
+                <div class="amenity-item">
+                    <span class="amenity-icon">✦</span>
+                    <h3>Кухня</h3>
+                    <p>Плита, Духовка, Холодильник, Морозильник</p>
+                </div>
+                <div class="amenity-item">
+                    <span class="amenity-icon">✦</span>
+                    <h3>Экспедиция</h3>
+                    <p>Полная автономность в море</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="route" class="route">
+        <div class="container route-container">
+            <div class="route-desc-sticky">
+                <span class="subtitle">Путешествие</span>
+                <h2>С Севера на Юг</h2>
+                <p>Продуманный маршрут по самым впечатляющим местам турецкой ривьеры.</p>
+                <img src="map.png" alt="Карта Маршрута" class="route-map-image">
+            </div>
+            <div class="route-list-minimal">
+                <div class="route-point">
+                    <h3>Ялова</h3>
+                    <p>Старт</p>
+                </div>
+                <div class="route-point">
+                    <h3>Пролив Дарданеллы</h3>
+                    <p>Между Европой и Азией</p>
+                </div>
+                <div class="route-point">
+                    <h3>Айвалык</h3>
+                    <p>Острова и оливковые рощи</p>
+                </div>
+                <div class="route-point">
+                    <h3>Бодрум</h3>
+                    <p>Античный Галикарнас</p>
+                </div>
+                <div class="route-point">
+                    <h3>Датча</h3>
+                    <p>Дикая природа</p>
+                </div>
+                <div class="route-point">
+                    <h3>Мармарис</h3>
+                    <p>Центр парусного спорта</p>
+                </div>
+                <div class="route-point">
+                    <h3>Книдос</h3>
+                    <p>Древний город на краю мыса</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-head">
+                <span class="subtitle">Атмосфера</span>
+                <h2>Галерея</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="g-item"><img src="Photo 01.png" alt="Yacht Mood"></div>
+                <div class="g-item"><img src="Photo 02.png" alt="Yacht Interior"></div>
+                <div class="g-item"><img src="Photo 03.png" alt="Ocean View"></div>
+                <!-- Note: Filenames are Case Sensitive usually, respecting "Photo 04.png" format seen in list_dir -->
+                <div class="g-item"><img src="Photo 04.png" alt="Deck Life"></div>
+                <div class="g-item"><img src="Photo 05.png" alt="Sunset"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="pricing">
+        <div class="container">
+            <div class="section-head">
+                <span class="subtitle">Участие</span>
+                <h2>Стоимость Экспедиции</h2>
+                <p>Простые форматы аренды на 7 дней</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-box">
+                    <span class="price-type">Каюта</span>
+                    <div class="price-val">$1500</div>
+                    <span class="price-dur">за 7 дней</span>
+                    <ul class="price-list">
+                        <li>Двухместная каюта</li>
+                        <li>Общие удобства</li>
+                        <li>Весь маршрут</li>
+                    </ul>
+                    <a href="https://t.me/Konstantinstcapitan" class="price-link">Забронировать</a>
+                </div>
+                <div class="price-box" style="background: rgba(255,255,255,0.05);">
+                    <span class="price-type">Вся Яхта</span>
+                    <div class="price-val">$5000</div>
+                    <span class="price-dur">за 7 дней (Private)</span>
+                    <ul class="price-list">
+                        <li>Весь катамаран для вас</li>
+                        <li>До 8-10 гостей</li>
+                        <li>Капитан включен</li>
+                    </ul>
+                    <a href="https://t.me/Konstantinstcapitan" class="price-link">Забронировать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 2rem 0; opacity: 0.5; font-size: 0.8rem;">
+            &copy; 2025 Konstantin Yachting.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
